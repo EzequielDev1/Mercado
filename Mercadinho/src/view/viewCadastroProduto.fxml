@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="640.0" prefWidth="980.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.controllerCadastroProduto">
+   <children>
+      <Pane prefHeight="640.0" prefWidth="150.0" style="-fx-background-color: #FF6D70;" />
+      <Line endX="572.9332275390625" endY="-1.52587890625E-5" layoutX="363.0" layoutY="42.0" startX="-157.73330688476562" startY="-1.52587890625E-5" stroke="#e63a3a" strokeWidth="3.0" />
+      <Text fill="#e63a3a" layoutX="231.0" layoutY="33.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CADASTRO DE PRODUTOS">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtNome" layoutX="204.0" layoutY="106.0" prefHeight="35.0" prefWidth="395.0" style="-fx-background-radius: 15;" />
+      <Text layoutX="204.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nome">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtCodBarra" layoutX="671.0" layoutY="106.0" prefHeight="35.0" prefWidth="266.0" style="-fx-background-radius: 15;" />
+      <Text layoutX="671.0" layoutY="95.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Código de barra">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="204.0" layoutY="190.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data de Fabricação">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <DatePicker fx:id="txtDataFab" layoutX="204.0" layoutY="203.0" prefHeight="35.0" prefWidth="223.0" />
+      <TextField fx:id="txtPrecoUn" layoutX="204.0" layoutY="309.0" prefHeight="35.0" prefWidth="171.0" style="-fx-background-radius: 15;" />
+      <Text layoutX="204.0" layoutY="298.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Unitário">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtEstoque" layoutX="470.0" layoutY="309.0" prefHeight="35.0" prefWidth="114.0" style="-fx-background-radius: 15;" />
+      <Text layoutX="470.0" layoutY="296.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Estoque">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Button fx:id="btSalvar" layoutX="544.0" layoutY="562.0" mnemonicParsing="false" onAction="#actionSalvar" prefHeight="35.0" prefWidth="182.0" style="-fx-background-radius: 15; -fx-background-color: #32A24E;" text="Salvar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="27.0" fitWidth="86.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../icons/solar_clipboard-linear.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btCancelar" layoutX="756.0" layoutY="562.0" mnemonicParsing="false" onAction="#actionCancelar" prefHeight="35.0" prefWidth="182.0" style="-fx-background-radius: 15; -fx-background-color: #BC3333;" text="Cancelar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="27.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../icons/mdi-light_delete.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ChoiceBox fx:id="txtTipoUn" layoutX="730.0" layoutY="200.0" prefHeight="35.0" prefWidth="142.0" style="-fx-background-radius: 15;" />
+      <Text layoutX="728.0" layoutY="189.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tipo Unitário">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="470.0" layoutY="189.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data de Validade">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <DatePicker fx:id="txtDataVal" layoutX="470.0" layoutY="202.0" prefHeight="35.0" prefWidth="223.0" />
+   </children>
+</AnchorPane>
